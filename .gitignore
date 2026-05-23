@@ -1,0 +1,16 @@
+/vendor/
+/node_modules/
+/.env
+composer.lock
+
+# arquivos do VS Code
+.vscode/
+
+# logs/cache
+*.log
+.cache/
+tmp/
+
+# arquivos do sistema
+.DS_Store
+Thumbs.db
